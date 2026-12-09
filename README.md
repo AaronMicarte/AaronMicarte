@@ -1,6 +1,6 @@
 <!-- HEADER BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:161B22,100:881337&height=210&section=header&text=AARON%20MICARTE&fontSize=46&fontColor=E6EDF3&fontAlignY=38&desc=FULL-STACK%20%2F%2F%20MOBILE%20%2F%2F%20GAME%20DEV&descSize=15&descAlignY=62&descColor=FDA4AF&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:161B22,100:881337&height=210&section=header&text=AARON%20MICARTE&fontSize=46&fontColor=E6EDF3&fontAlignY=38&desc=FULL-STACK%20%2F%2F%20MOBILE%20%2F%2F%20GAME%20DEVELOPER&descSize=15&descAlignY=62&descColor=FDA4AF&animation=fadeIn" width="100%" />
 </div>
 
 <!-- TYPING SUBHEADER -->
